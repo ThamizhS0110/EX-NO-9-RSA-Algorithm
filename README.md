@@ -119,4 +119,3 @@ int main() {
 
 ## Result:
  The program is executed successfully.
-](https://github.com/ThamizhS0110/EX-NO-9-RSA-Algorithm.git)
